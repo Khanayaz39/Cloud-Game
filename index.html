@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cloud Game Firebase</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Firebase SDKs -->
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-database.js"></script>
+
+    <Script>
+    const firebaseConfig = {
+        apiKey: "AIzaSyDb4R6it1S9VuDf8C2SJvnFZaNVI0t75Bc",
+        authDomain: "cloud-game-22788.firebaseapp.com",
+        databaseURL: "https://cloud-game-22788-default-rtdb.asia-southeast1.firebasedatabase.app",
+        projectId: "cloud-game-22788",
+        storageBucket: "cloud-game-22788.firebasestorage.app",
+        messagingSenderId: "282346584710",
+        appId: "1:282346584710:web:3b37ff5b7a293d63c12f07",
+        measurementId: "G-R9017WVB13"
+    };
+    firebase.initializeApp(firebaseConfig);
+    const db = firebase.database();
+    </script>
+
+
+
+</head>
+<body>
+
+<h1>Firebase Cloud Game</h1>
+
+<canvas id="gameCanvas" width="600" height="600"></canvas>
+
+<script src="game.js"></script>
+
+</body>
+</html>
